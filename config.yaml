@@ -1,7 +1,0 @@
-app:
-  name: my-website
-  version: "1.0"
-  environment: production
-
-server:
-  port: 8080
